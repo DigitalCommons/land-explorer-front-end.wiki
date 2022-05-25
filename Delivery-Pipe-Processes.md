@@ -1,0 +1,33 @@
+Our delivery pipe has the following stages: 
+1.Inception
+2. Prioritisation
+3. Development
+4. Review & Test
+5. Release
+
+1. Inception and Prioritisation
+
+Enhancement and development tasks will come from:
+- Bugs
+- User Feature requests
+- Roadmap
+- Tech Debt
+
+User feature requests space coming soon.
+Published roadmap coming soon.
+
+3. Development
+
+Development happens on local machines and is committed to Github regularly. 
+We ask that contributors create a fork of the repo then submit PRs to the master branch. 
+Currently there are no unit tests, though BE unit tests will be prioritised in the near future. FE automated testing is not a priority currently.
+
+4. Review & Test
+
+There is no review process for core devs. Contributor PRs will be reviewed by a core dev before merging. 
+For features and significant bugs (as defined either because a dev would like an extra set of eyes or another team member would like to confirm the solution) the fix is deployed to the staging server for review. Once confirmed by the team the fix can be merged to master. 
+
+5. Release
+
+Regular releases also give us something for regular comms to our community. And by doing some basic testing on staging we can help to ensure the quality of releases. 
+We aim for one release a month. Release testing should confirm a base set of features are working correctly and the fixes that are in the release. We can use the commit descriptions to build release notes. 
