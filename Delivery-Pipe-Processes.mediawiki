@@ -1,5 +1,5 @@
 Our delivery pipe has the following stages: 
-1.Inception
+1. Inception
 2. Prioritisation
 3. Development
 4. Review & Test
