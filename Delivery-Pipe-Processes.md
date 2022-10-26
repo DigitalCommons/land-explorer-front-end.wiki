@@ -19,13 +19,13 @@ Prioritisation happens in fortnightly team meetings.
 ## 2. Development
 
 Development happens on local machines and is committed to Github regularly. 
-We ask that contributors create a fork of the repo then submit PRs to the master branch. 
+We ask that contributors create a fork of the repo then submit PRs to the development branch. 
 Currently there are no unit tests, though BE unit tests will be prioritised in the near future. FE automated testing is not a priority currently.
 
 ## 3. Review & Test
 
 There is no review process for core devs. Contributor PRs will be reviewed by a core dev before merging. 
-For features and significant bugs (as defined either because a dev would like an extra set of eyes or another team member would like to confirm the solution) the fix is deployed to the staging server for review. Once confirmed by the team the fix can be merged to master. 
+For features and significant bugs (as defined either because a dev would like an extra set of eyes or another team member would like to confirm the solution) the fix is deployed to the staging server for review. Once confirmed by the team the fix can be merged to main. 
 
 ## 4. Release
 
