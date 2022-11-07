@@ -1,6 +1,7 @@
 # Deployment Instructions
 
 Have your public ssh key added to the ssh file on the server.
+
 `ssh root@<hetzner-server-ip>` (On my machine I use aliases lx-stage and lx-prod)
 
 ## Static site
