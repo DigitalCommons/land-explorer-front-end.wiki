@@ -1,6 +1,7 @@
 # Deployment Instructions
 
-ssh root@[hetzner-server-ip] (On my machine I use aliases lx-stage and lx-prod)
+Have your public ssh key added to the ssh file on the server.
+`ssh root@<hetzner-server-ip>` (On my machine I use aliases lx-stage and lx-prod)
 
 ## Static site
 1. `cd land-explorer-static`
