@@ -11,19 +11,19 @@ This will pull the latest code from the development (staging) or main (productio
 
 ## Static site
 1. `cd land-explorer-static`
-1. `git pull` -> pulls the latest files
+1. `git pull` -> pull the latest files
 1. `cp -T -r ./src /var/www/html` -> copy the output into the default html directory
 
 ## Front end
 1. `cd land-explorer-front-end`
-1. `git pull` -> pulls the latest code
+1. `git pull` -> pull the latest code
 1. `yarn build` -> this takes a while, 1-2 minutes
 1. `cp -T -r ./dist /var/www/app` -> copy the output into the app directory
 
 ## Back end
 1. `cd land-explorer-back-end`
-1. `git pull' -> pulls the latest code
-1. `npm run build` -> transpiles ts into js
+1. `git pull' -> pull the latest code
+1. `npm run build` -> transpile ts into js
 1. `npx sequelize-cli db:migrate` -> run migrations
 1. `npx sequelize-cli db:seed:all` -> run seeder
 1. `pm2 restart 0` -> restart the backend process
