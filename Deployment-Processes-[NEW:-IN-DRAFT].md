@@ -5,7 +5,7 @@ Have your public ssh key added to the ssh file on the server.
 `ssh root@<hetzner-server-ip>` (On my machine I use aliases lx-stage and lx-prod)
 
 In the top level of each repository (static, frontend, backend), run the command
-`./scripts/deploy.sh`
+`bash scripts/deploy.sh`
 
 This will pull the latest code from the development (staging) or main (production) branches, build/transpile the output, and run any outstanding migration/seeding scripts. Or follow the manual instructions below.
 
