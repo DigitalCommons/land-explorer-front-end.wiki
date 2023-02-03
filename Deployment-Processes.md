@@ -23,7 +23,7 @@ This will pull the latest code from the development (staging) or main (productio
 
 ## Back end
 1. `cd land-explorer-back-end`
-1. `git pull' -> pull the latest code
+1. `git pull` -> pull the latest code
 1. `npm run build` -> transpile ts into js
 1. `npx sequelize-cli db:migrate` -> run migrations
 1. `npx sequelize-cli db:seed:all` -> run seeder
