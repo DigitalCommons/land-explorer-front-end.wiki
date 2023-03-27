@@ -25,7 +25,7 @@ All new features or bugfixes on the backend should have [unit tests](https://git
 ## 3. Review & Test
 
 Core dev and Contributor PRs should be reviewed by a core dev before merging. 
-For features and significant bugs (as defined either because a dev would like an extra set of eyes or another team member would like to confirm the solution) the fix is deployed to the staging server for review. Once confirmed by the team the fix can be merged to main. 
+When the fix is merged to development, the fix should be [deployed to the staging server](https://github.com/DigitalCommons/land-explorer-front-end/wiki/Deployment-Processes) for QA testing.
 
 ## 4. Release
 
