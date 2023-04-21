@@ -24,9 +24,19 @@ A good unit test is:
 
 * **Isolated.** Its result should only depend on the unit being tested. To eliminate the influence of external factors, both the test and the unit under test should not access network resources, databases, file system, etc. A good test replaces external interfaces with test objects (e.g. fakes, stubs) that we can control.
 
-### Test-driven development (TDD)
+### Behaviour-driven development (BDD)
 
-<TODO: will write this once we've had a go at developing a new feature using TDD>
+When adding a new feature, we write the code and unit tests together using _behaviour-driven development_ (BDD). The technique produces specifications of the code in non-technical language, making it more understandable, and encourages writing testable, modularised code.
+
+[Here is a useful guide](https://javascript.info/testing-mocha#behavior-driven-development-bdd) on BDD. The usual development flow, which is explained in more detail in the guide, is as follows:
+
+1. An initial spec is written, with tests for the most basic functionality.
+1. An initial implementation is created.
+1. We run the tests to check whether the code works. While the functionality is not complete, errors are displayed. We make corrections until the tests pass.
+1. Now we have a working initial implementation with tests.
+1. We add more use cases to the spec, probably not yet supported by the implementations. Tests start to fail.
+1. Go to 3, update the implementation till tests give no errors.
+1. Repeat steps 3-6 till the functionality is ready.
 
 ## How do I run the automated tests?
 
