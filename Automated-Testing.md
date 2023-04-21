@@ -27,3 +27,8 @@ A good unit test is:
 ### Test-driven development (TDD)
 
 <TODO: will write this once we've had a go at developing a new feature using TDD>
+
+## How do I run the automated tests?
+
+Currently only the backend has automated tests. See its [README](https://github.com/DigitalCommons/land-explorer-back-end/blob/main/README.md#unit-tests) for instructions on how to run tests locally.
+The tests also run in a continuous integration (CI) pipeline, using GitHub Actions. The config for this is [here](https://github.com/DigitalCommons/land-explorer-back-end/blob/main/.github/workflows/node.js.yml).
