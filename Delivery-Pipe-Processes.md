@@ -25,7 +25,7 @@ All new features or bugfixes on the backend should have [unit tests](https://git
 ## 3. Review & Test
 
 Core dev and Contributor PRs should be reviewed by a core dev before merging. And the automated tests that run in the CI pipeline must pass.
-After the fix is merged to development, the fix should be [deployed to the staging server](https://github.com/DigitalCommons/land-explorer-front-end/wiki/Deployment-Processes) for QA testing.
+After the fix is merged to development, the code will be [automatically deployed to the staging server](https://github.com/DigitalCommons/land-explorer-front-end/wiki/Deployment-Processes#continuous-delivery-only-on-staging) for QA testing.
 
 ## 4. Release
 
