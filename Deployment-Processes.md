@@ -1,30 +1,17 @@
 # Deployment Instructions
 
-Have your public ssh key added to the ssh file on the server.
+## Continuous delivery (only on staging)
 
-`ssh root@<hetzner-server-ip>` (On my machine I use aliases lx-stage and lx-prod)
+We have set up continuous delivery on the staging server, so when you push to the `development` branch of each repository (static, frontend, backend), the new code is automatically pulled, built and deployed. We achieve this using GitHub actions and webhooks. If this isn't working, you can debug the hook runner using the [job logs](https://staging.hook-runner.landexplorer.coop/). Make any fixes to the hook runner in [this repo](https://github.com/DigitalCommons/land-explorer-hook-runner) and upload the new code to the staging server.
 
-In the top level of each repository (static, frontend, backend):
-1. check we are in the correct branch ('development' on staging, 'master' on production) with `git status`
-1. run the command `bash scripts/deploy.sh`
+## How to deploy manually
 
-This will pull the latest code from the development (staging) or main (production) branches, build/transpile the output, and run any outstanding migration/seeding scripts. Or follow the manual instructions below.
+We haven't set up continuous delivery on the production server, so you need to deploy code for releases manually.
 
-## Static site
-1. `cd land-explorer-static`
-1. `git pull` -> pull the latest files
-1. `cp -T -r ./src /var/www/html` -> copy the output into the default html directory
+You can also deploy code to the staging server manually, which may be necessary if the hook runner isn't working or if you want to temporarily deploy code from a custom branch that isn't `development`.
 
-## Front end
-1. `cd land-explorer-front-end`
-1. `git pull` -> pull the latest code
-1. `yarn build` -> this takes a while, 1-2 minutes
-1. `cp -T -r ./dist /var/www/app` -> copy the output into the app directory
-
-## Back end
-1. `cd land-explorer-back-end`
-1. `git pull` -> pull the latest code
-1. `npm run build` -> transpile ts into js
-1. `npx sequelize-cli db:migrate` -> run migrations
-1. `npx sequelize-cli db:seed:all` -> run seeder
-1. `pm2 restart 0` -> restart the backend process
+1. Have your public ssh key added to the ssh file on the server.
+1. `ssh root@<hetzner-server-ip>`
+1. In the top level of each repository (static, frontend, backend), run:
+    1. `git status` to check we are in the correct branch (e.g. 'main' on production)
+    1. `bash scripts/deploy.sh`. This will pull the latest code, build/transpile the output, and run any outstanding migration scripts.
