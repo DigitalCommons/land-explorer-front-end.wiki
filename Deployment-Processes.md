@@ -1,3 +1,9 @@
+# Our servers
+
+We have a staging server at https://staging.landexplorer.coop/ and a production server at https://landexplorer.coop/
+
+Generally, we deploy the `development` branch of each codebase to staging, where we do QA testing, and the `main` release branches to the production server.
+
 # Deployment Instructions
 
 ## Continuous delivery (only on staging)
