@@ -18,6 +18,6 @@ You can also deploy code to the staging server manually, which may be necessary 
 
 1. Have your public ssh key added to the ssh file on the server.
 1. `ssh root@<hetzner-server-ip>`
-1. In the top level of each repository (static, frontend, backend), run:
+1. `cd land-explorer-static` / `cd land-explorer-front-end` / `cd land-explorer-back-end`, run:
     1. `git status` to check we are in the correct branch (e.g. 'main' on production)
     1. `bash scripts/deploy.sh`. This will pull the latest code, build/transpile the output, and run any outstanding migration scripts.
