@@ -16,6 +16,11 @@ User feature requests space coming soon.
 Published roadmap coming soon.
 Prioritisation happens in fortnightly team meetings.
 
+Bugs are prioritised by considering the following criteria:
+- How many users are impacted?
+- How critical is the feature impacted?
+- Is there a workaround?
+
 ## 2. Development
 
 Development happens on local machines and is committed to Github regularly. 
