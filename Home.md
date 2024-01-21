@@ -1,1 +1,1 @@
-Welcome to the land-explorer-front-end wiki!
+Welcome to the Land Explorer wiki!
