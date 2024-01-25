@@ -27,6 +27,7 @@ There is very low unit test coverage across LX. Our intention is to add unit tes
 **FAQ**
 
 _What if the budgets are tight?_ - I don't care.
+
 _What if we don't have time?_ - I don't care... but also, don't stress yourself out. We're living through a mass extinction event and I'm writing about unit tests.
 
 Please do treat this as a wiki and add any additional notes of information as it becomes available.
