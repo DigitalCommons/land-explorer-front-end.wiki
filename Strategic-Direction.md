@@ -25,7 +25,8 @@ This is a big project. Our agreed approach is that we will start to move strateg
 There is very low unit test coverage across LX. Our intention is to add unit tests to all new functionality. It is imperative that unit testing is costed into new projects. This means Developers adding unit test time to their estimates and Product folk ensuring this is included. 
 
 **FAQ**
-What if the budgets are tight? - I don't care.
-What if we don't have time? - I don't care... but also, don't stress yourself out. We're living through a mass extinction event and I'm writing about unit tests.
+
+_What if the budgets are tight?_ - I don't care.
+_What if we don't have time?_ - I don't care... but also, don't stress yourself out. We're living through a mass extinction event and I'm writing about unit tests.
 
 Please do treat this as a wiki and add any additional notes of information as it becomes available.
