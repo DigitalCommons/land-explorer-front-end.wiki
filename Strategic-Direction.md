@@ -22,7 +22,7 @@ The following is the start of a list of endpoints needed that will be unique for
 
 This is a big project. Our agreed approach is that we will start to move strategically in this direction. When the opportunity arises within other work to create one or more of these endpoints, we will do this. It is unlikely we'll be able to get through all of these without specific funding at some point. We **need** to include unit tests in estimates so that we have full coverage of new features in this area. Any design will be complex and very susceptible to bugs.
 
-# Unit Testing
+# Unit Test Coverage
 
 There is very low unit test coverage across LX. Our intention is to add unit tests to all new functionality. It is imperative that unit testing is costed into new projects. This means Developers adding unit test time to their estimates and Product folk ensuring this is included. 
 
