@@ -1,3 +1,7 @@
+Some user support tips and tricks.
+
+# Manually resetting a user's password
+
 It happens that there can be bugs in the password reset flow. In such a case we need to manually update a password.
 
 The easiest way to do this is to:
