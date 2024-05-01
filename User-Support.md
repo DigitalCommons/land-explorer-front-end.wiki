@@ -4,9 +4,8 @@ Some user support tips and tricks.
 
 It happens that there can be bugs in the password reset flow. In such a case we need to manually update a password.
 
-The easiest way to do this is to:
-1. Come up with a random temporary password for the user
-2. Use a tool like https://bcrypt.online/ to turn this temp password into an encryted hash
-3. `UPDATE user SET password=<hashed value> WHERE username=<email>; ` to update the password
-4. Confirm that a user has correctly updated, as the user might not have used the same email address to request help
-5. Let the user know, including how to change their password to something more secure.
+The easiest way to do this is to set their password to `password1`:
+1. `SELECT password FROM user WHERE username="password1_reset_template@fakedomain.coop"`; this returns the encrypted hash of `password1` by selecting the dummy user that has been added to the database for this purpose
+3. `UPDATE user SET password=<hashed value returned in step 1> WHERE username=<email>; ` to update the password of the real user
+4. Confirm that 1 database record has updated as expected, and test logging in to the user with `password1`. If this fails, maybe the user signed up to LX with a different email address.
+5. Let the user know their password has been reset, and how to change their password to something more secure.
