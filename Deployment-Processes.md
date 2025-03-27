@@ -21,3 +21,5 @@ You can also deploy code to the staging server manually, which may be necessary 
 1. Navigate to the directory of the codebase being deployed e.g. `cd land-explorer-static` or `cd land-explorer-front-end` or `cd land-explorer-back-end`.
     1. `git status` to check we are in the correct branch (e.g. 'main' on production)
     1. `bash scripts/deploy.sh`. This will pull the latest code, build/transpile it, run any outstanding migration scripts, and reload the server.
+    1. Sometimes it's worth checking `git log` that your commit has actually been pulled.
+
