@@ -11,7 +11,7 @@ Think about which properties would be useful to include in the events, how the s
 
 ## Implementation
 
-You can find the base analytics implementation in `instrument.ts` on the back-end. We create have created some convenience functions in the app that can be used to send analytics. They extend the base implementation in order to include data that is commonly sent with events.
+You can find the base analytics implementation in `instrument.ts` on the back-end. We have created some convenience functions in the app that can be used to send analytics. They extend the base implementation in order to include data that is commonly sent with events.
 
 You should choose a suitable convenience function in this order:
 
