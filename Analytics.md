@@ -28,4 +28,4 @@ For all the above functions, you supply
 
 You can test your implementation on your dev server by looking at the console logs on the back-end. Where an event is tracked, a log will be sent, showing the event name and all the data included.
 
-Finally, once the analytic is deployed to staging for QA, you can login to the Mixpanel console (ask Lynne for access via your DCC email) and test that the events are appearing in the console.
+Finally, once the analytic is deployed to staging for QA, you can login to the Mixpanel console (main account is admin@, you can log in via bitward and create yourself a personal account with your email address) and test that the events are appearing in the console.
