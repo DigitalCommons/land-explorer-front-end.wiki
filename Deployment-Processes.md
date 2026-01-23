@@ -4,6 +4,8 @@ We have a staging server at https://staging.landexplorer.coop/ and a production 
 
 Generally, we deploy the `development` branch of each codebase to staging, where we do QA testing, and the `main` release branches to the production server.
 
+The LX staging and production servers also point to our Property Boundaries Service, which lives on staging-2 and prod-2 respectively. You can find more details about the PBS [here](https://github.com/DigitalCommons/property-boundaries-service).
+
 # Deployment Instructions
 
 ## Continuous delivery (only on staging)
@@ -23,3 +25,4 @@ You can also deploy code to the staging server manually, which may be necessary 
     1. `bash scripts/deploy.sh`. This will pull the latest code, build/transpile it, run any outstanding migration scripts, and reload the server.
     1. Sometimes it's worth checking `git log` that your commit has actually been pulled.
 
+If you are doing a release and there are changes to the Property Boundaries Service too, make sure to deploy there too! See the [PBS documentation](https://digitalcommons.github.io/property-boundaries-service/deployment/#subsequent-updates) for details on how to do this.
